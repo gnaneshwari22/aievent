@@ -1,0 +1,7 @@
+{
+  "name": "Copy of AI Event Planner Pro",
+  "description": "An AI-powered assistant to streamline personal and professional event planning. It provides tailored recommendations for venues, automated scheduling, and collaborative tools to simplify the entire process.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
